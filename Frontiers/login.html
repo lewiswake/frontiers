@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Frontiers Research Group</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta
+      name="description"
+      content="Login to access exclusive white papers from Frontiers Research Group, a UK-based organisation exploring cybersecurity and AI."
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <div class="logo">
+          <img
+            src="images/logo.svg"
+            alt="Frontiers Research Group Logo"
+            width="250"
+          />
+        </div>
+        Frontiers Research Group
+      </div>
+      <p>
+        Exploring International Relations, Cybersecurity & AI - Based in the
+        United Kingdom
+      </p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="people.html">Our Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="whitepaper.html">White Paper Access</a>
+    </nav>
+
+    <div class="container">
+      <h1>Login to Your Account</h1>
+      <p>
+        Access exclusive content and research papers from Frontiers Research
+        Group.
+      </p>
+
+      <!-- Error Message (shown only if URL contains ?error=invalid) -->
+      <div
+        id="error-message"
+        style="display: none; color: red; margin-bottom: 10px"
+      >
+        Invalid username or password. Please try again.
+      </div>
+
+      <form class="login-form" action="process_login.php" method="POST">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p>Don't have an account? <a href="whitepaper.html">Register here</a>.</p>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2025 Frontiers Research Group - Based in the United Kingdom |
+        info@frontiers-research.org
+      </p>
+    </footer>
+
+    <script>
+      // Simple check for the ?error=invalid query string and show the error message
+      if (window.location.search.includes("error=invalid")) {
+        document.getElementById("error-message").style.display = "block";
+      }
+    </script>
+  </body>
+</html>

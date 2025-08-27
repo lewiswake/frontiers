@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>White Paper Access - Frontiers Research Group</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta
+      name="description"
+      content="Register for access to exclusive white papers from Frontiers Research Group, a UK-based organisation exploring cybersecurity and AI."
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <div class="logo">
+          <img
+            src="images/logo.svg"
+            alt="Frontiers Research Group Logo"
+            width="250"
+          />
+        </div>
+        Frontiers Research Group
+      </div>
+      <p>
+        Exploring International Relations, Cybersecurity & AI - Based in the
+        United Kingdom
+      </p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="people.html">Our Team</a>
+      <a href="contact.html">Contact</a>
+      <a href="whitepaper.html">White Paper Access</a>
+    </nav>
+
+    <div class="container">
+      <h1>Register for White Paper Access</h1>
+      <p>
+        Frontiers Research Group offers exclusive access to its latest white
+        paper:
+        <strong
+          >"Artificial Intelligence in Modern Cyber Conflicts - Trends &
+          Forecasts 2025"</strong
+        >. To download this document, please create an account below.
+      </p>
+
+      <form
+        class="registration-form"
+        action="process_registration.php"
+        method="POST"
+      >
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="username">Create Username</label>
+        <input type="text" id="username" name="username" required />
+
+        <label for="password">Create Password</label>
+        <input type="password" id="password" name="password" required />
+
+        <label for="confirm_password">Confirm Password</label>
+        <input
+          type="password"
+          id="confirm_password"
+          name="confirm_password"
+          required
+        />
+
+        <button type="submit">Register & Access White Paper</button>
+      </form>
+
+      <p>Already registered? <a href="login.html">Login here</a>.</p>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2025 Frontiers Research Group - Based in the United Kingdom |
+        info@frontiers-research.org
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,476 @@
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xml:lang="en" version="2.0">
+  <channel>
+    <title>James Gregory Lectures on Science and Christianity</title>
+    <link>https://www.jamesgregory.org.uk</link>
+    <atom:link href="https://www.jamesgregory.org.uk/feed.xml" rel="self" type="application/rss+xml" />
+    <description>James Gregory public lectures on Science and Christianity bring world-class scholars to St Andrews to present perspectives on the relationship of faith and science. Supported by the John Templeton Foundation as part of the School of Divinity's Scientists in Congregations, Scotland program.</description>
+    <lastBuildDate>Wed, 10 Apr 2024 09:00:00 GMT</lastBuildDate>
+    <language>en-us</language>
+    <copyright>2024 James Gregory Lectures on Science and Christianity</copyright>
+    <itunes:image href="https://jamesgregory.org.uk/scientists-in-congregations-logo-2000x2000.jpg" />
+    <image>
+      <url>https://jamesgregory.org.uk/scientists-in-congregations-logo-2000x2000.jpg</url>
+      <title>James Gregory Lectures on Science and Christianity</title>
+      <link>https://www.jamesgregory.org.uk/</link>
+    </image>
+    <itunes:summary>James Gregory public lectures on Science and Christianity bring world-class scholars to St Andrews to present perspectives on the relationship of faith and science. Supported by the John Templeton Foundation as part of the School of Divinity's Scientists in Congregations, Scotland program.</itunes:summary>
+    <itunes:subtitle>Lectures on science, religion, and human flourishing.</itunes:subtitle>
+    <itunes:author>Scientists in Congregations, Scotland</itunes:author>
+    <itunes:owner>
+      <itunes:name>Scientists in Congregations, Scotland</itunes:name>
+      <itunes:email>webmaster@jamesgregory.org.uk</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Arts" />
+    <pubDate>Wed, 10 Apr 2024 09:00:00 GMT</pubDate>
+    <author>webmaster@jamesgregory.org.uk</author>
+    <item>
+      <title>Can a Scientist Believe in the Resurrection? - Dr. Tom Wright</title>
+      <link>http://jamesgregory.org.uk/downloads/Tom_Wright/lecture/Tom_Wright_Lecture.mp3</link>
+      <description>Lecture and discussion by Dr. Tom Wright on the topic of resurrection and science.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-1</guid>
+      <pubDate>Thu, 20 Dec 2007 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Has Science Made Religion Redundant? - Dr. Denis Alexander</title>
+      <link>http://jamesgregory.org.uk/downloads/Denis_Alexander/discussion/Alexander_discussion.mp3</link>
+      <description>Discussion by Dr. Denis Alexander on the relevance of religion in the modern scientific context.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-2</guid>
+      <pubDate>Thu, 21 Feb 2008 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Islam and Science - Dr. Bruno Abd-al-Haqq Guiderdoni</title>
+      <link>http://jamesgregory.org.uk/downloads/Bruno_Guiderdoni/lecture/bruno_guiderdoni_lecture.mp3</link>
+      <description>Lecture by Dr. Bruno Abd-al-Haqq Guiderdoni on the intersections and dialogues between Islam and modern science.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-3</guid>
+      <pubDate>Thu, 17 Apr 2008 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Does God Interact with His Suffering World? - Revd Dr. John Polkinghorne</title>
+      <link>http://jamesgregory.org.uk/downloads/John_Polkinghorne/john_polkinghorne_lecture.mp3</link>
+      <description>Lecture by Revd Dr. John Polkinghorne discussing divine interaction with the world amidst human suffering.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-4</guid>
+      <pubDate>Thu, 9 Oct 2008 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Global Warming - Is It Real and What Should We Do? - Sir John Houghton</title>
+      <link>http://jamesgregory.org.uk/downloads/John_Houghton/lecture/John_Houghton_lecture.mp3</link>
+      <description>Lecture by Sir John Houghton on the reality of global warming and potential responses.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-5</guid>
+      <pubDate>Thu, 19 Feb 2009 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Life - Creation or Evolution? - Prof. Kenneth Miller</title>
+      <link>http://www.jamesgregory.org.uk/downloads/Ken_Miller/lecture/ken_miller_lecture.mp3</link>
+      <description>Lecture by Prof. Kenneth Miller discussing the scientific perspectives on creation and evolution.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-6</guid>
+      <pubDate>Thu, 30 Apr 2009 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>God, Science and the New Atheism - Prof. Keith Ward</title>
+      <link>http://jamesgregory.org.uk/downloads/Keith_Ward/lecture/keith_ward_lecture.mp3</link>
+      <description>Lecture by Prof. Keith Ward on the challenges posed by new atheism to traditional religious beliefs.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-7</guid>
+      <pubDate>Thu, 29 Oct 2009 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>God and the Big Bang - The Revd Prof. David Wilkinson</title>
+      <link>http://jamesgregory.org.uk/downloads/David_Wilkinson/lecture/David_Wilkinson_lecture.mp3</link>
+      <description>Lecture by The Revd Prof. David Wilkinson exploring the theological implications of the Big Bang theory.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-8</guid>
+      <pubDate>Thu, 18 Feb 2010 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Is There More to Life Than Genes? - Prof. Pauline Rudd</title>
+      <link>http://jamesgregory.org.uk/downloads/Pauline_Rudd/lecture/pauline_rudd_lecture.mp3</link>
+      <description>Lecture by Prof. Pauline Rudd on the genetic basis of life and its implications for understanding our existence.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-9</guid>
+      <pubDate>Thu, 21 Oct 2010 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a Scientist Believe in Miracles? - Prof. Colin Humphreys</title>
+      <link>http://jamesgregory.org.uk/downloads/Colin_Humphreys/lecture/colin_humphreys_lecture.mp3</link>
+      <description>Lecture by Prof. Colin Humphreys on the compatibility of miracles with scientific understanding.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-10</guid>
+      <pubDate>Thu, 3 Mar 2011 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Psychology and Religion - Prof. David Myers</title>
+      <link>http://www.jamesgregory.org.uk/downloads/David_Myers/lecture/David_Myers_lecture.mp3</link>
+      <description>Lecture by Prof. David Myers exploring the interactions between psychological science and religious belief.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-11</guid>
+      <pubDate>Thu, 28 Apr 2011 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Origin and End of the Universe - A Challenge for Christianity? - The Revd Prof. David Wilkinson</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2013/12/James-Gregory-Lecture-Audio-Nov-2013.mp3</link>
+      <description>Continuation of the discussion by The Revd Prof. David Wilkinson on cosmological insights and their implications for Christian doctrine.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-14</guid>
+      <pubDate>Mon, 18 Nov 2013 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a Scientist Trust the New Testament? - The Rt Revd Prof. N. T. Wright</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/03/NT-Wright-Gregory-Lecture-17-Feb-2014.mp3</link>
+      <description>Lecture by The Rt Revd Prof. N. T. Wright exploring the historical and scientific trustworthiness of the New Testament.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-15</guid>
+      <pubDate>Mon, 17 Feb 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a Scientist Trust the New Testament? - Questions and Answers - The Rt Revd Prof. N. T. Wright</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2013/11/James-Gregory-Lecture-Audio-NT-Wright-Feb-2014-Q-and-A.mp3</link>
+      <description>Q and A session with The Rt Revd Prof. N. T. Wright on the New Testament in a scientific context.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-16</guid>
+      <pubDate>Mon, 17 Feb 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2014 Templeton Prize Lecture</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/04/Audio_Templeton-Prize-Lecture-2014.mp3</link>
+      <description>Lecture session of the 2014 Templeton Prize, exploring themes of spirituality and science.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-17</guid>
+      <pubDate>Mon, 14 Apr 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2014 Templeton Prize Q and A Period</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/04/Audio_Templeton-Prize-QandA-period.mp3</link>
+      <description>Q and A session from the 2014 Templeton Prize, addressing audience questions on spirituality and science.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-18</guid>
+      <pubDate>Mon, 14 Apr 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Do the Miracles of Jesus Contradict Science? - Dr. Mark Harris</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/04/Gregory_Lecture_April_2014.mp3</link>
+      <description>Lecture by Dr. Mark Harris exploring the scientific scrutiny of biblical miracles.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-19</guid>
+      <pubDate>Mon, 21 Apr 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Do the Miracles of Jesus Contradict Science? - Questions and Answers - Dr. Mark Harris</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/04/Gregory_Lecture_April_2014_QandA.mp3</link>
+      <description>Q and A session with Dr. Mark Harris discussing the relationship between biblical miracles and scientific understanding.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-20</guid>
+      <pubDate>Mon, 21 Apr 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Introduction of Being Entirely: Creation out of Nothing? - Prof. John Webster</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/01_John_Webster.mp3</link>
+      <description>Lecture by Prof. John Webster discussing creation ex nihilo within theological and scientific frameworks.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-21</guid>
+      <pubDate>Sat, 23 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Creation, Providence and Evolution - Dr. Denis Alexander</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/02_Denis_Alexander.mp3</link>
+      <description>Dr. Denis Alexander explores the interplay between creation beliefs, divine providence, and evolutionary theory.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-22</guid>
+      <pubDate>Sat, 23 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Chastened Image: Christological Reflections on Human Embodiment and the State of What We Know - Prof. Trevor Hart</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/03_Trevor_Hart.mp3</link>
+      <description>Prof. Trevor Hart's lecture on Christology, human embodiment, and contemporary knowledge.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-23</guid>
+      <pubDate>Sat, 23 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Christian Thought and Natural Science: Two Perspectives or Two Worlds? - Prof. John Haldane</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/04_John_Haldane.mp3</link>
+      <description>Prof. John Haldane discusses the intersections and tensions between Christian thought and natural science.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-24</guid>
+      <pubDate>Sat, 23 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Theological and Neuroscience Windows on Anger in the Church - Prof. Rod Wilson</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/05_Rod_Wilson.mp3</link>
+      <description>Prof. Rod Wilson presents on the theological and neuroscientific perspectives on anger within church contexts.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-25</guid>
+      <pubDate>Sun, 24 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Have We Outgrown Genesis? On the Hermeneutics of Natural Science - Prof. Francis Watson</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/06_Francis_Watson.mp3</link>
+      <description>Prof. Francis Watson explores the hermeneutical challenges posed by natural sciences to the biblical texts of Genesis.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-26</guid>
+      <pubDate>Sun, 24 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>'The Trees of the Field Shall Clap Their Hands' (Isaiah 55:12): What Does It Mean to Say That Creation Praises the Creator? - Prof. Mark Harris</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/07_Mark_Harris.mp3</link>
+      <description>Prof. Mark Harris discusses the biblical imagery of creation praising the creator and its implications for contemporary ecological and theological thought.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-27</guid>
+      <pubDate>Sun, 24 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Natural Knowledge of God, Darwinian Evolution, and the Sensus Divinitatis - Prof. C. Stephen Evans</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/08_Stephen_Evans.mp3</link>
+      <description>Prof. C. Stephen Evans examines the natural knowledge of God in light of Darwinian evolution and the concept of a 'sensus divinitatis'.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-28</guid>
+      <pubDate>Sun, 24 Aug 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What Is a Person? Insights from Neuroscience and Christianity - Prof. John Wyatt</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2014/10/Gregory_Lecture_Sept_2014.mp3</link>
+      <description>Prof. John Wyatt delivers insights on the concept of 'personhood' from both neuroscience and Christian perspectives.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-29</guid>
+      <pubDate>Mon, 29 Sep 2014 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Science-and-Religion Delusion: Towards a Theology of Science - Prof. Tom McLeish</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/02/James_Gregory_Lecture_Feb_2015.mp3</link>
+      <description>Prof. Tom McLeish challenges prevailing misconceptions about the conflict between science and religion, proposing a new theological framework.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-31</guid>
+      <pubDate>Mon, 16 Feb 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Templeton Prize Lecture: L'Arche - A Road to Peace Through Disability - Revd Prof John Swinton and Jean Vaniers</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/04/Templeton-Prize-Lecture-Apr-2015.mp3</link>
+      <description>Lecture by Revd Prof John Swinton and Jean Vaniers discussing the role of disability in fostering peace, from the 2015 Templeton Prize Lecture.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-33</guid>
+      <pubDate>Wed, 8 Apr 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>2015 Templeton Prize Q and A: L'Arche - A Road to Peace Through Disability - Revd Prof John Swinton and Jean Vaniers</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/04/Templeton-Prize-Lecture-Apr-2015-Q-and-A.mp3</link>
+      <description>Q and A session following the 2015 Templeton Prize lecture on peace through disability.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-34</guid>
+      <pubDate>Wed, 8 Apr 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What is Consciousness? - Rowan Williams</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/04/Rowan-Williams-lecture.mp3</link>
+      <description>Lecture by Rowan Williams exploring the complex topic of consciousness from both scientific and philosophical perspectives.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-35</guid>
+      <pubDate>Mon, 13 Apr 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What is Consciousness? - Questions and Answers - Rowan Williams</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/04/Rowan-Williams-Q-and-A.mp3</link>
+      <description>Q and A session with Rowan Williams on the subject of consciousness following his lecture.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-36</guid>
+      <pubDate>Mon, 13 Apr 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Christ and Cosmos: Christian Perspectives on Astronomical Discoveries - Dr. Deborah Haarsma</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_1.mp3</link>
+      <description>Lecture by Dr. Deborah Haarsma discussing the intersection of Christian theology and astronomical discoveries.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-37</guid>
+      <pubDate>Sat, 29 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Our Chalcedonian Moment: Christological Imagination for Scientific Challenges - Prof. James K. A. Smith</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_2.mp3</link>
+      <description>Prof. James K. A. Smith discusses how Christological imagination can respond to contemporary scientific challenges.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-38</guid>
+      <pubDate>Sat, 29 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>All Things Cohere in Christ: Creation, Providence, and Redemption in Colossians 1:15-23 - Prof. Grant Macaskill</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_3.mp3</link>
+      <description>Prof. Grant Macaskill delivers a theological exploration of the Epistle to the Colossians, focusing on creation, providence, and redemption.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-39</guid>
+      <pubDate>Sat, 29 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Form from Formlessness: Jesus Christ After the Big Bang - Dr. Brian Brock</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_4.mp3</link>
+      <description>Dr. Brian Brock examines the theological implications of cosmological theories such as the Big Bang in understanding Jesus Christ.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-40</guid>
+      <pubDate>Sat, 29 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Memory Research and the Gospels - Prof. Richard Bauckham</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_5.mp3</link>
+      <description>Prof. Richard Bauckham explores the implications of memory research for understanding the narratives of the Gospels.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-41</guid>
+      <pubDate>Sun, 30 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Laboratory of the Cross – Towards a Theologia Crucis of Science - Prof. Wilson Poon</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/09/Lecture_6.mp3</link>
+      <description>Prof. Wilson Poon discusses the concept of a 'theologia crucis' in the context of scientific inquiry and discovery.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-42</guid>
+      <pubDate>Sun, 30 Aug 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Free Scientific Inquiry and Faith - A Lesson from History - Prof. Randall Zachman</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/10/Randall_Lecture.mp3</link>
+      <description>Prof. Randall Zachman explores historical examples of the relationship between scientific inquiry and religious faith.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-43</guid>
+      <pubDate>Mon, 28 Sep 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Free Scientific Inquiry and Faith - Q and A Session - Prof. Randall Zachman</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/10/Randall_Q_A.mp3</link>
+      <description>Q and A session with Prof. Randall Zachman following his lecture on the interplay between scientific inquiry and faith.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-44</guid>
+      <pubDate>Mon, 28 Sep 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beholding the Glory: Science, Faith and Poetry in Conversation</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2015/10/Randall_Q_A.mp3</link>
+      <description>A multidisciplinary dialogue featuring Tom Wright, Micheal O'Siadhail, Eric Priest, and Judith Wolfe, exploring the intersections of science, faith, and poetry.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-45</guid>
+      <pubDate>Sat, 10 Oct 2015 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Theology, Spirituality and Hope: Reimagining Mental Health - Prof. John Swinton</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2016/11/swinton-lecture-audio.mp3</link>
+      <description>Prof. John Swinton discusses how theology and spirituality can contribute to a reimagined approach to mental health.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-46</guid>
+      <pubDate>Fri, 11 Nov 2016 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Theology, Spirituality and Hope: Mental Health Q and A Session - Prof. John Swinton</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2016/11/swinton-q-and-a-audio.mp3</link>
+      <description>Q and A session with Prof. John Swinton following his lecture on the contributions of theology and spirituality to mental health practices.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-47</guid>
+      <pubDate>Fri, 11 Nov 2016 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Emergence of Life - Prof. Simon Conway Morris</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/03/conway-morris-lecture.mp3</link>
+      <description>Lecture by Prof. Simon Conway Morris on the scientific perspectives on the origins of life on Earth.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-48</guid>
+      <pubDate>Mon, 27 Feb 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Emergence of Life Q and A Session - Prof. Simon Conway Morris</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/03/conway-morris-q-and-a.mp3</link>
+      <description>Q and A session with Prof. Simon Conway Morris following his lecture on the origins of life.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-49</guid>
+      <pubDate>Mon, 27 Feb 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reflections on Christian-Muslim Relations - Prof. Mona Siddiqui</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/03/conway-morris-lecture.mp3</link>
+      <description>Prof. Mona Siddiqui discusses the interfaith dialogue between Christianity and Islam, exploring common grounds and differences.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-50</guid>
+      <pubDate>Mon, 8 May 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reflections on Christian-Muslim Relations Q and A - Prof. Mona Siddiqui</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/03/conway-morris-q-and-a.mp3</link>
+      <description>Q and A session with Prof. Mona Siddiqui following her lecture on Christian-Muslim relations.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-51</guid>
+      <pubDate>Mon, 8 May 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What Do Scientists Think about Religion? - Elaine Howard Ecklund</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/10/Ecklund-lecture.mp3</link>
+      <description>Elaine Howard Ecklund explores how scientists perceive and interact with religious beliefs in their personal and professional lives.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-52</guid>
+      <pubDate>Mon, 9 Oct 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What Do Scientists Think about Religion? Q and A - Elaine Howard Ecklund</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/10/Ecklund-Q-and-A.mp3</link>
+      <description>Q and A session with Elaine Howard Ecklund on her research into the religious beliefs and skepticism among scientists.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-53</guid>
+      <pubDate>Mon, 9 Oct 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Christian Response to the Ecological Crisis - Father John Chryssavgis</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/11/Chryssavgis-lecture.m4a</link>
+      <description>Father John Chryssavgis discusses the theological and practical responses Christians can offer to the global ecological crisis.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-54</guid>
+      <pubDate>Mon, 13 Nov 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Christian Response to the Ecological Crisis Q and A - Father John Chryssavgis</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2017/11/Chryssavgis-lecture-Q-and-A.m4a</link>
+      <description>Q and A session with Father John Chryssavgis following his lecture on the role of Christianity in addressing environmental issues.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-55</guid>
+      <pubDate>Mon, 13 Nov 2017 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Truth and Myth about Darwinism and Christianity - Professor John Hedley Brooke</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/03/Brooke-James-Gregory-lecture.mp3</link>
+      <description>Professor John Hedley Brooke explores the historical and conceptual relationships between Darwinism and Christianity.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-56</guid>
+      <pubDate>Mon, 5 Mar 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Truth and Myth about Darwinism and Christianity Q and A - Professor John Hedley Brooke</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/03/Brooke-Q-and-A.mp3</link>
+      <description>Q and A session with Professor John Hedley Brooke discussing the nuances in the debate over Darwinism and Christian beliefs.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-57</guid>
+      <pubDate>Mon, 5 Mar 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can Compassion Transform Society? - Professor Anne Pessi</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/10/Pessi-James-Gregory-lecture.mp3</link>
+      <description>Professor Anne Pessi discusses the potential of compassion as a transformative force in society.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-58</guid>
+      <pubDate>Mon, 1 Oct 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can Compassion Transform Society? Q and A - Professor Anne Pessi</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/10/Pessi-Q-and-A.mp3</link>
+      <description>Q and A session with Professor Anne Pessi exploring the role of compassion in social change and conflict resolution.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-59</guid>
+      <pubDate>Mon, 1 Oct 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Learning the Lessons of Quantum Mechanics - Bishop Joanna Penberthy</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/12/Penbury-Lecture.mp3</link>
+      <description>Lecture by Bishop Joanna Penberthy on the implications of quantum mechanics for understanding the universe and our place within it.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-60</guid>
+      <pubDate>Mon, 12 Nov 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Learning the Lessons of Quantum Mechanics Q and A - Bishop Joanna Penberthy</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2018/12/Penbury-Q-and-A.mp3</link>
+      <description>Q and A session with Bishop Joanna Penberthy following her lecture on quantum mechanics.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-61</guid>
+      <pubDate>Mon, 12 Nov 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Valuing Life at the End of Life - Professor Patrick Smith</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2019/03/Patrick-Smith-Lecture.mp3</link>
+      <description>Professor Patrick Smith discusses ethical, philosophical, and spiritual considerations in end-of-life care.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-62</guid>
+      <pubDate>Mon, 25 Feb 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Valuing Life at the End of Life Q and A - Professor Patrick Smith</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2019/03/Patrick-Smith-Q-and-A.mp3</link>
+      <description>Q and A session with Professor Patrick Smith on the moral and spiritual issues faced in end-of-life situations.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-63</guid>
+      <pubDate>Mon, 25 Feb 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Spirituality of Eating - Professor Norman Wirzba</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2019/03/Patrick-Smith-Lecture.mp3</link>
+      <description>Professor Norman Wirzba explores the spiritual and ethical dimensions of food production and consumption.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-64</guid>
+      <pubDate>Mon, 4 Nov 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Spirituality of Eating Q and A - Professor Norman Wirzba</title>
+      <link>http://www.jamesgregory.org.uk/wp-content/uploads/2019/03/Patrick-Smith-Q-and-A.mp3</link>
+      <description>Q and A session with Professor Norman Wirzba following his discussion on the intersection of spirituality and our dietary choices.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-65</guid>
+      <pubDate>Mon, 4 Nov 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Should We Love Everyone? - Professor Meghan Sullivan</title>
+      <link>https://jamesgregory.org.uk/wp-content/uploads/2022/10/meghan-sullivan-lecture.mp3</link>
+      <description>Professor Meghan Sullivan examines the philosophical and theological basis for universal love and its challenges.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-66</guid>
+      <pubDate>Mon, 3 Oct 2022 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can We Update Religion for the Anthropocene? - Professor Philip Clayton</title>
+      <link>https://jamesgregory.org.uk/wp-content/uploads/2023/11/Philip-Clayton-James-Gregory-Lecture-1.mp3</link>
+      <description>Professor Philip Clayton discusses the need for a theological update in light of the Anthropocene era.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-67</guid>
+      <pubDate>Mon, 23 Oct 2023 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Does My Brain Fit with the World Around Me? An Evolutionary Psychological Perspective - Professor Justin Barrett</title>
+      <link>https://jamesgregory.org.uk/wp-content/uploads/2024/04/justin-barrett.mp3</link>
+      <description>Professor Justin Barrett explores evolutionary psychology and its insights into human behavior and cognition in relation to our environment.</description>
+      <guid isPermaLink="false">James-Gregory-ItemID-68</guid>
+      <pubDate>Mon, 4 Mar 2024 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

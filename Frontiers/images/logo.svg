@@ -1,0 +1,13 @@
+<svg width="250" height="60" xmlns="http://www.w3.org/2000/svg">
+    <!-- Globe wireframe -->
+    <circle cx="30" cy="30" r="28" stroke="#ffffff" stroke-width="2" fill="none"/>
+    <path d="M2,30 C8,10 52,10 58,30" stroke="#ffffff" stroke-width="1" fill="none"/>
+    <path d="M2,30 C8,50 52,50 58,30" stroke="#ffffff" stroke-width="1" fill="none"/>
+    <line x1="30" y1="2" x2="30" y2="58" stroke="#ffffff" stroke-width="1"/>
+    <line x1="15" y1="2" x2="15" y2="58" stroke="#ffffff" stroke-width="0.5"/>
+    <line x1="45" y1="2" x2="45" y2="58" stroke="#ffffff" stroke-width="0.5"/>
+    <line x1="2" y1="30" x2="58" y2="30" stroke="#ffffff" stroke-width="1"/>
+
+    <!-- Text -->
+    <text x="70" y="37" font-family="Arial, sans-serif" font-size="28" fill="#ffffff">Frontiers</text>
+</svg>
